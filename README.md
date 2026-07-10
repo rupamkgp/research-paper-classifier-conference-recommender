@@ -52,7 +52,7 @@ Research-Paper-Classifier/
 
 ---
 
-##  Feature Engineering (1,773 Features)
+## Feature Engineering
 
 Exactly **1773 features** are extracted from each research paper:
 1. **TF-IDF Features (1500)**: Fitted on the combined preprocessed title and abstract text.
