@@ -1,0 +1,10 @@
+abbreviation,name,subject_area,h5_index,acceptance_rate
+CVPR,IEEE/CVF Conference on Computer Vision and Pattern Recognition,Computer Vision & Pattern Recognition,420,25%
+NeurIPS,Conference on Neural Information Processing Systems,Machine Learning & Computational Neuroscience,305,22%
+ICML,International Conference on Machine Learning,Machine Learning & Deep Learning,248,23%
+ICLR,International Conference on Learning Representations,Representation Learning & Neural Networks,290,28%
+ACL,Annual Meeting of the Association for Computational Linguistics,Natural Language Processing & Computation,185,21%
+EMNLP,Conference on Empirical Methods in Natural Language Processing,Natural Language Processing & Empirical Methods,150,22%
+KDD,ACM SIGKDD Conference on Knowledge Discovery and Data Mining,Data Mining & Knowledge Discovery,115,18%
+AAAI,AAAI Conference on Artificial Intelligence,Artificial Intelligence & Symbolic AI,160,20%
+IJCAI,International Joint Conference on Artificial Intelligence,Artificial Intelligence & Multi-Agent Systems,100,19%
