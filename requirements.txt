@@ -1,0 +1,12 @@
+streamlit
+optuna
+spacy
+transformers
+pandas
+numpy
+scikit-learn
+torch
+matplotlib
+seaborn
+ipykernel
+notebook
